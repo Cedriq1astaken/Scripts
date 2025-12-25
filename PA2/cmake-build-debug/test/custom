@@ -1,0 +1,6 @@
+if (!ind && $z == 6) {
+    ind = 'goodbye';
+}
+else {
+    ind = 'goodbye';
+};

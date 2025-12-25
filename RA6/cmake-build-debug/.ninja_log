@@ -1,0 +1,4 @@
+# ninja log v6
+2	285	7841740036400911	build.ninja	8ca24cadaac59175
+6	837	7841738450255940	CMakeFiles/RA6.dir/DecToBaseN.cpp.obj	61cfa6e651c64fca
+7	678	7841739210957175	CMakeFiles/RA6.dir/progRA6.cpp.obj	394f674aef83c24a
